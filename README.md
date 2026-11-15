@@ -1,9 +1,9 @@
 ## Hi, I'm Yuki Omori👋
 
 Javaを用いたアプリケーション開発を中心に勉強しています。
-今後はクラウドやセキュリティ技術を組み合わせ、より実践的で安全なシステム開発を目指します。
-現在privateでクラウドを利用した会員登録・管理を行うアプリケーションの開発を行っています。
+現在privateでクラウドを利用した会員登録・管理を行うAndroidアプリケーションの開発を行っています。
 個人情報をどこまで取得し、誰が何を閲覧や編集できるようにすべきなのか、外部からの攻撃に対してどのような対策をするかの勉強中です。
+動作の確認ができたら次の段階としてSPA + REST API構成の学習を予定しています。
 
 <!--
 **yuki-omori-dev/yuki-omori-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
