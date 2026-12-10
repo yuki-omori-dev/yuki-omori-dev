@@ -1,6 +1,7 @@
 ## Hi, I'm Yuki Omori👋
 
 Javaを用いたアプリケーション開発を中心に勉強しています。
+
 現在はSpring BootとReactでECサイトを構築し、SPA + REST API構成の学習をしています。
 
 <!--
